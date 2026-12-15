@@ -1,0 +1,945 @@
+
+/* UMUMIY SOZLAMALAR */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #edf2f5;
+    color: #172541;
+    line-height: 1.5;
+    transition: 0.3s;
+}
+
+button,
+input,
+select {
+    font-family: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+.hidden {
+    display: none !important;
+}
+
+.container {
+    max-width: 1250px;
+    width: 90%;
+    margin: 30px auto;
+}
+
+/* HEADER */
+
+.header {
+    max-width: 1250px;
+    width: 90%;
+    margin: 0 auto;
+    padding: 20px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 25px;
+    color: #172541;
+}
+
+.theme-btn {
+    padding: 10px 17px;
+    border: 1px solid #d1d9e0;
+    border-radius: 25px;
+    background: transparent;
+    color: #172541;
+    font-weight: bold;
+}
+
+/* NAVIGATION */
+
+.navigation {
+    display: flex;
+    gap: 35px;
+    margin: 35px 0 25px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #172541;
+}
+
+.navigation a {
+    text-decoration: none;
+    color: #172541;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.navigation a:hover {
+    color: #e9af00;
+}
+
+/* QIDIRUV PANELI */
+
+.search-box {
+    background: #142440;
+    color: white;
+    padding: 30px;
+    border-radius: 5px;
+    min-height: 235px;
+    margin-bottom: 45px;
+}
+
+.search-box h1 {
+    font-size: 32px;
+    margin-bottom: 5px;
+}
+
+.search-box > p {
+    color: #aeb9ca;
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+.form-row {
+    display: flex;
+    gap: 10px;
+    align-items: end;
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.input-group label {
+    font-size: 12px;
+    color: #c0cada;
+    margin-bottom: 5px;
+}
+
+.input-group input,
+.input-group select {
+    width: 100%;
+    padding: 12px;
+    background: #1e3154;
+    border: 1px solid #344766;
+    border-radius: 4px;
+    color: white;
+    outline: none;
+}
+
+.yellow-btn {
+    background: #f4b900;
+    color: #172541;
+    border: none;
+    padding: 13px 22px;
+    border-radius: 4px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.yellow-btn:hover {
+    background: #dca600;
+    transform: translateY(-2px);
+}
+
+.change-route {
+    color: #f4b900 !important;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+.quick-routes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+}
+
+.route-btn {
+    padding: 7px 12px;
+    color: white;
+    background: transparent;
+    border: 1px solid #40516c;
+    border-radius: 20px;
+    font-size: 11px;
+}
+
+.route-btn:hover {
+    background: #f4b900;
+    color: #142440;
+}
+
+/* POYEZD KARTOCHKALARI */
+
+.trains {
+    margin-bottom: 40px;
+}
+
+.trains h1 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.train-cards {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 12px;
+}
+
+.train-card {
+    background: white;
+    border: 1px solid #d8dfe5;
+    border-radius: 5px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.train-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px #00000015;
+}
+
+.train-image {
+    height: 90px;
+    background: #142440;
+}
+
+.train-info {
+    padding: 12px;
+}
+
+.train-info h3 {
+    font-size: 17px;
+    margin-bottom: 4px;
+}
+
+.train-info p {
+    font-size: 11px;
+    color: #77818e;
+}
+
+.train-info .price {
+    margin-top: 8px;
+    color: #172541;
+    font-size: 13px;
+    font-weight: bold;
+    border: 1px solid #ddd;
+    padding: 7px;
+}
+
+.vip-price {
+    color: #172541 !important;
+    font-weight: bold;
+    border: 1px solid #e9bd22;
+    padding: 7px;
+    margin-top: 5px;
+}
+
+.vip {
+    background: #f4b900;
+    color: #172541 !important;
+    padding: 7px;
+    margin-top: 5px;
+    font-weight: bold;
+}
+
+/* FOOTER */
+
+.contact {
+    width: 100%;
+    margin-top: 40px;
+    padding: 45px 4%;
+    background: #f3f6f8;
+    color: #172541;
+    border-top: 1px solid #dce2e7;
+
+    display: grid;
+    grid-template-columns: 1.15fr 1.3fr 1.15fr 1fr;
+    gap: 30px;
+}
+
+.footer-column {
+    min-width: 0;
+}
+
+.footer-logo {
+    font-size: 20px;
+    margin-bottom: 25px;
+    color: #172541;
+}
+
+.footer-column h3 {
+    color: #a68c5e;
+    font-size: 12px;
+    margin-bottom: 14px;
+    font-weight: bold;
+}
+
+.footer-note {
+    color: #687482;
+    font-size: 13px;
+    line-height: 1.8;
+    margin-bottom: 12px;
+}
+
+.copyright {
+    color: #687482;
+    font-size: 13px;
+    margin-top: 35px;
+}
+
+.footer-contact-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    margin-bottom: 23px;
+}
+
+.footer-icon {
+    color: #a68c5e;
+    font-size: 27px;
+    line-height: 1;
+}
+
+.footer-contact-item h2 {
+    font-size: 17px;
+    margin: 3px 0;
+    color: #172541;
+    overflow-wrap: anywhere;
+}
+
+.footer-contact-item h2 a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.footer-contact-item h2 a:hover {
+    color: #b28b38;
+}
+
+.footer-contact-item h3 {
+    margin-bottom: 5px;
+}
+
+.footer-contact-item p {
+    font-size: 11px;
+    color: #687482;
+    line-height: 1.6;
+}
+
+.footer-address {
+    font-size: 17px;
+    line-height: 1.5;
+    margin-bottom: 25px;
+    color: #172541;
+}
+
+.footer-social-title {
+    margin-top: 28px;
+}
+
+.footer-socials {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 18px 0;
+}
+
+.footer-socials a {
+    width: 39px;
+    height: 39px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    background: #27b8c5;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 19px;
+    transition: 0.3s;
+}
+
+.footer-socials a:nth-child(2) {
+    background: #d94c91;
+}
+
+.footer-socials a:hover {
+    transform: translateY(-4px);
+}
+
+.footer-info p {
+    font-size: 13px;
+    margin-bottom: 12px;
+    color: #39475a;
+    line-height: 1.6;
+}
+
+.footer-bottom-info {
+    margin-top: 25px;
+}
+
+.footer-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 20px;
+}
+
+.footer-badges span {
+    padding: 8px 10px;
+    border: 1px solid #ccd5df;
+    background: white;
+    color: #39475a;
+    font-size: 11px;
+    border-radius: 3px;
+}
+
+/* KIRISH VA RO'YXATDAN O'TISH */
+
+.auth-page {
+    width: 90%;
+    max-width: 1250px;
+    margin: 30px auto;
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    gap: 20px;
+}
+
+.auth-left {
+    background: #142440;
+    color: white;
+    padding: 30px;
+    border-radius: 5px;
+}
+
+.auth-left h1 {
+    font-size: 27px;
+    margin-bottom: 15px;
+}
+
+.auth-left p {
+    font-size: 13px;
+    color: #b2bdcd;
+}
+
+.auth-left ul {
+    list-style: none;
+    margin-top: 25px;
+}
+
+.auth-left li {
+    margin: 15px 0;
+    color: #f4b900;
+    font-weight: bold;
+}
+
+.auth-right {
+    background: white;
+    padding: 25px;
+    border: 1px solid #dce2e7;
+    border-radius: 5px;
+}
+
+.auth-tabs {
+    display: flex;
+    gap: 20px;
+    border-bottom: 2px solid #172541;
+    padding-bottom: 12px;
+    margin-bottom: 15px;
+}
+
+.auth-tabs button {
+    border: none;
+    background: transparent;
+    color: #172541;
+    font-weight: bold;
+}
+
+.auth-right h2 {
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.auth-right form > input,
+.auth-right .form-row input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 10px;
+    border: 1px solid #d6dce1;
+    border-radius: 4px;
+    background: #edf1f4;
+    outline: none;
+}
+
+.auth-right input:focus {
+    border-color: #f4b900;
+}
+
+.agree {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    font-size: 12px;
+    margin: 10px 0;
+}
+
+.full-btn {
+    width: 100%;
+    margin-top: 10px;
+}
+
+.auth-bottom {
+    text-align: center;
+    font-size: 13px;
+    margin-top: 15px;
+}
+
+.auth-bottom a {
+    color: #172541;
+    font-weight: bold;
+}
+
+/* TELEFONNI TASDIQLASH */
+
+.simple-page {
+    width: 90%;
+    max-width: 1250px;
+    margin: 30px auto;
+    min-height: 350px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.otp-box {
+    width: 350px;
+    background: white;
+    border: 3px solid #2498dc;
+    padding: 25px;
+    text-align: center;
+}
+
+.otp-box h2 {
+    font-size: 22px;
+    margin-bottom: 8px;
+}
+
+.otp-box p {
+    color: #818b98;
+    font-size: 12px;
+    margin: 10px 0;
+}
+
+.otp-inputs {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin: 20px 0;
+}
+
+.otp-inputs input {
+    width: 43px;
+    height: 45px;
+    text-align: center;
+    font-size: 20px;
+    border: 1px solid #ccd4dd;
+    border-radius: 5px;
+}
+
+/* REYSLAR NATIJASI */
+
+.search-small {
+    background: #142440;
+    padding: 15px;
+    border-radius: 5px;
+    margin: 20px 0;
+}
+
+.search-small form {
+    display: flex;
+    gap: 8px;
+}
+
+.search-small input {
+    min-width: 0;
+    flex: 1;
+    padding: 12px;
+    background: #1e3154;
+    border: 1px solid #40516c;
+    color: white;
+    border-radius: 4px;
+}
+
+.filter-buttons {
+    display: flex;
+    gap: 8px;
+    margin: 10px 0;
+}
+
+.filter-buttons button,
+.class-options button {
+    background: white;
+    border: 1px solid #d5dce3;
+    padding: 8px 14px;
+    border-radius: 20px;
+    color: #172541;
+}
+
+.filter-buttons button:hover,
+.class-options button.active {
+    background: #142440;
+    color: white;
+}
+
+.result-list {
+    background: #142440;
+    color: white;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.result-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 18px;
+    border-bottom: 1px solid #34435e;
+}
+
+.result-item h3 {
+    font-size: 16px;
+}
+
+.result-item p {
+    color: #aeb9ca;
+    font-size: 12px;
+}
+
+.result-price {
+    color: #f4b900;
+    font-weight: bold;
+}
+
+.result-item .yellow-btn {
+    padding: 10px 20px;
+}
+
+/* CHIPTA RASMIYLASHTIRISH */
+
+.booking-box {
+    background: white;
+    padding: 25px;
+    border: 1px solid #d9dfe5;
+    border-radius: 5px;
+}
+
+.booking-box h3 {
+    margin: 10px 0;
+}
+
+.booking-box p {
+    font-size: 13px;
+    color: #77818e;
+}
+
+.class-options {
+    display: flex;
+    gap: 10px;
+    margin: 15px 0;
+}
+
+.booking-box .form-row input {
+    flex: 1;
+    min-width: 0;
+    padding: 12px;
+    background: #edf1f4;
+    border: 1px solid #d5dce3;
+    border-radius: 4px;
+}
+
+.total {
+    margin-top: 20px;
+    font-size: 18px;
+}
+
+.total strong {
+    font-size: 22px;
+}
+
+.booking-box form > .yellow-btn {
+    display: block;
+    margin: 15px 0 0 auto;
+}
+
+/* CHIPTA TAYYOR */
+
+.ticket-box {
+    display: flex;
+    justify-content: space-between;
+    background: white;
+    border: 2px solid #172541;
+    border-radius: 5px;
+    padding: 25px;
+    margin: 20px 0;
+}
+
+.ticket-code {
+    border-left: 2px dashed #172541;
+    padding: 20px;
+    text-align: center;
+}
+
+.ticket-code p {
+    font-size: 12px;
+    color: #77818e;
+}
+
+.success-message {
+    color: #25835c;
+    margin-bottom: 10px;
+}
+
+/* BUYURTMANI TEKSHIRISH */
+
+.check-box {
+    background: white;
+    padding: 25px;
+    border-radius: 5px;
+    border: 1px solid #d5dce3;
+}
+
+.check-box form {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.check-box input {
+    flex: 1;
+    min-width: 0;
+    padding: 12px;
+    background: #edf1f4;
+    border: 1px solid #d5dce3;
+    border-radius: 4px;
+}
+
+/* QORONG'I REJIM */
+
+body.dark {
+    background: #0d1729;
+    color: #f1f3f6;
+}
+
+body.dark .header,
+body.dark .navigation a {
+    color: white;
+}
+
+body.dark .logo {
+    color: white;
+}
+
+body.dark .theme-btn {
+    color: white;
+    border-color: #53617a;
+}
+
+body.dark .train-card,
+body.dark .auth-right,
+body.dark .booking-box,
+body.dark .check-box,
+body.dark .ticket-box,
+body.dark .otp-box {
+    background: #1a2942;
+    color: white;
+    border-color: #34435e;
+}
+
+body.dark .train-info h3,
+body.dark .train-info .price,
+body.dark .train-info .vip-price {
+    color: white !important;
+}
+
+body.dark .auth-right input,
+body.dark .booking-box input,
+body.dark .check-box input {
+    background: #243550;
+    color: white;
+    border-color: #43536d;
+}
+
+body.dark .auth-tabs button,
+body.dark .auth-bottom,
+body.dark .auth-bottom a {
+    color: white;
+}
+
+body.dark .ticket-box {
+    border-color: #53617a;
+}
+
+/* FOOTER QORONG'I REJIM */
+
+body.dark .contact {
+    background: #142440;
+    color: white;
+    border-color: #34435e;
+}
+
+body.dark .footer-logo,
+body.dark .footer-contact-item h2,
+body.dark .footer-address {
+    color: white;
+}
+
+body.dark .footer-info p,
+body.dark .footer-note,
+body.dark .copyright,
+body.dark .footer-contact-item p {
+    color: #b7c2d2;
+}
+
+body.dark .footer-badges span {
+    background: #1e3154;
+    color: white;
+    border-color: #43536d;
+}
+
+/* PLANSНЕТ VA NOUTBUK */
+
+@media (max-width: 1000px) {
+    .contact {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .train-cards {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .auth-page {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* TELEFON */
+
+@media (max-width: 600px) {
+
+    .container,
+    .header,
+    .auth-page,
+    .simple-page {
+        width: 94%;
+    }
+
+    .header {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .logo {
+        font-size: 20px;
+    }
+
+    .navigation {
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    .navigation a {
+        font-size: 12px;
+    }
+
+    .search-box {
+        padding: 20px;
+    }
+
+    .search-box h1 {
+        font-size: 24px;
+    }
+
+    .form-row {
+        flex-wrap: wrap;
+    }
+
+    .input-group {
+        flex: 1 1 100%;
+    }
+
+    .search-box .yellow-btn {
+        width: 100%;
+    }
+
+    .train-cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .train-info h3 {
+        font-size: 14px;
+    }
+
+    .auth-left,
+    .auth-right {
+        padding: 20px;
+    }
+
+    .auth-right .form-row {
+        display: block;
+    }
+
+    .search-small form,
+    .check-box form {
+        flex-direction: column;
+    }
+
+    .result-item {
+        flex-wrap: wrap;
+    }
+
+    .result-item .yellow-btn {
+        width: 100%;
+    }
+
+    .booking-box .form-row {
+        flex-direction: column;
+    }
+
+    .booking-box .form-row input {
+        width: 100%;
+    }
+
+    .ticket-box {
+        flex-direction: column;
+    }
+
+    .ticket-code {
+        border-left: none;
+        border-top: 2px dashed #172541;
+    }
+
+    .contact {
+        grid-template-columns: 1fr;
+        padding: 30px 20px;
+        gap: 28px;
+    }
+
+    .footer-contact-item h2 {
+        font-size: 16px;
+    }
+
+    .footer-address {
+        font-size: 16px;
+    }
+
+    .copyright {
+        margin-top: 25px;
+    }
+}

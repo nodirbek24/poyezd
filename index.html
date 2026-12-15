@@ -1,0 +1,517 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bek temir yo'l kassasi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <h2 class="logo">🟨 Bek temir yo'l kassasi</h2>
+        <button id="themeBtn" class="theme-btn">Qorong'i / Yorug'</button>
+    </header>
+
+    <!-- ASOSIY SAHIFA -->
+    <main id="homePage" class="container">
+
+        <h3>Poyezd jadvali</h3>
+
+        <nav class="navigation">
+            <a href="#search">Buyurtmani tekshirish</a>
+            <a href="#cities">Shahar atrofidagi poyezdlar</a>
+        </nav>
+
+        <!-- CHIPTA QIDIRISH -->
+        <section class="search-box" id="search">
+
+            <h1>Poyezd chiptasini onlayn oling</h1>
+            <p>Yo'nalish va sanani tanlang, reys va sinfni belgilang. Chipta bir necha daqiqada tayyor.</p>
+
+            <form id="searchForm">
+                <div class="form-row">
+
+                    <div class="input-group">
+                        <label>Qayerdan</label>
+                        <select id="from">
+                            <option>Toshkent</option>
+                            <option>Samarqand</option>
+                            <option>Buxoro</option>
+                            <option>Andijon</option>
+                            <option>Namangan</option>
+                        </select>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Qayerga</label>
+                        <select id="to">
+                            <option>Samarqand</option>
+                            <option>Toshkent</option>
+                            <option>Buxoro</option>
+                            <option>Andijon</option>
+                            <option>Namangan</option>
+                        </select>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Sana</label>
+                        <input type="date" id="date" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Yo'lovchilar</label>
+                        <input type="number" id="passengers" min="1" max="6" value="1">
+                    </div>
+
+                    <button type="submit" class="yellow-btn">
+                        Reys qidirish
+                    </button>
+
+                </div>
+            </form>
+
+            <p class="change-route">⇄ Yo'nalishni almashtirish</p>
+
+            <div class="quick-routes">
+                <button class="route-btn">Toshkent-Samarqand</button>
+                <button class="route-btn">Toshkent-Buxoro</button>
+                <button class="route-btn">Toshkent-Andijon</button>
+                <button class="route-btn">Samarqand-Toshkent</button>
+            </div>
+
+        </section>
+
+        <!-- POYEZDLAR -->
+        <section class="trains" id="cities">
+
+            <h1>Poyezdlarimiz</h1>
+
+            <div class="train-cards">
+
+                <div class="train-card">
+                    <div class="train-image"></div>
+                    <div class="train-info">
+                        <h3>Afrosiyob 768</h3>
+                        <p>Toshkent – Samarqand – Buxoro</p>
+                        <p>3 soat 40 daq</p>
+                        <p class="price">330 000 so'm</p>
+                        <p class="vip-price">495 000 so'm</p>
+                        <p class="vip">★ VIP - 726 000 so'm</p>
+                    </div>
+                </div>
+
+                <div class="train-card">
+                    <div class="train-image"></div>
+                    <div class="train-info">
+                        <h3>Afrosiyob 770</h3>
+                        <p>Toshkent – Samarqand – Buxoro</p>
+                        <p>3 soat 40 daq</p>
+                        <p class="price">330 000 so'm</p>
+                        <p class="vip-price">495 000 so'm</p>
+                        <p class="vip">★ VIP - 726 000 so'm</p>
+                    </div>
+                </div>
+
+                <div class="train-card">
+                    <div class="train-image"></div>
+                    <div class="train-info">
+                        <h3>Sharq 010</h3>
+                        <p>Toshkent – Samarqand – Navoiy</p>
+                        <p>6 soat 40 daq</p>
+                        <p class="price">300 000 so'm</p>
+                        <p class="vip-price">450 000 so'm</p>
+                        <p class="vip">★ VIP - 660 000 so'm</p>
+                    </div>
+                </div>
+
+                <div class="train-card">
+                    <div class="train-image"></div>
+                    <div class="train-info">
+                        <h3>Nasaf 046</h3>
+                        <p>Toshkent – Samarqand – Qarshi</p>
+                        <p>6 soat 40 daq</p>
+                        <p class="price">280 000 so'm</p>
+                        <p class="vip-price">420 000 so'm</p>
+                        <p class="vip">★ VIP - 616 000 so'm</p>
+                    </div>
+                </div>
+
+                <div class="train-card">
+                    <div class="train-image"></div>
+                    <div class="train-info">
+                        <h3>Vodiy 052</h3>
+                        <p>Toshkent – Namangan – Andijon</p>
+                        <p>4 soat 50 daq</p>
+                        <p class="price">243 000 so'm</p>
+                        <p class="vip-price">365 000 so'm</p>
+                        <p class="vip">★ VIP - 535 000 so'm</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer class="contact">
+
+            <!-- 1-UstUN: SAYT HAQIDA -->
+            <div class="footer-column footer-brand">
+
+                <h2 class="footer-logo">🚆 BEK TEMIR YO‘L KASSASI</h2>
+
+                <p class="footer-note">
+                    Poyezd chiptalarini qulay va tez qidirish xizmati.
+                </p>
+
+            
+
+                <p class="copyright">
+                    © 2026 Bek temir yo‘l kassasi. Barcha huquqlar himoyalangan.
+                </p>
+
+            </div>
+
+            <!-- 2-UstUN: ALOQA MARKAZI -->
+            <div class="footer-column">
+
+                <h3>ALOQA MARKAZI</h3>
+
+                <div class="footer-contact-item">
+                    <span class="footer-icon">☎</span>
+                    <div>
+                        <h2>1005</h2>
+                        <p>Kecha-kunduz</p>
+                    </div>
+                </div>
+
+                <div class="footer-contact-item">
+                    <span class="footer-icon">☎</span>
+                    <div>
+                        <h3>Elektron chiptalar bo‘yicha</h3>
+                        <h2>+998 71 299 94 50</h2>
+                        <p>Dushanba – Juma, 9:00 dan 18:00 gacha</p>
+                    </div>
+                </div>
+
+                <div class="footer-contact-item">
+                    <span class="footer-icon">☎</span>
+                    <div>
+                        <h3>Ishonch telefoni</h3>
+                        <h2>+998 71 237 99 98</h2>
+                        <p>Dushanba – Juma, 9:00 dan 18:00 gacha</p>
+                    </div>
+                </div>
+
+                <div class="footer-contact-item">
+                    <span class="footer-icon">☎</span>
+                    <div>
+                        <h3>Devonxona</h3>
+                        <h2>+998 71 237 96 68</h2>
+                        <p>Dushanba – Juma, 9:00 dan 18:00 gacha</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- 3-UstUN: MANZIL VA IJTIMOIY TARMOQLAR -->
+            <div class="footer-column">
+
+                <h3>MANZIL</h3>
+
+                <h2 class="footer-address">
+                    O‘zbekiston Respublikasi,<br>
+                    Toshkent, 100060,<br>
+                    T. Shevchenko ko‘chasi, 7
+                </h2>
+
+                <h3 class="footer-social-title">MENING IJTIMOIY TARMOQLARIM</h3>
+
+                <div class="footer-socials">
+                    <a href="https://t.me/rustamovich_n7"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       aria-label="Telegram">➤</a>
+
+                    <a href="https://instagram.com/nod1rbek.7"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       aria-label="Instagram">◎</a>
+                </div>
+
+                <p class="footer-note">
+                    Telegram: @rustamovich_n7
+                </p>
+
+                <p class="footer-note">
+                    Instagram: @nod1rbek.7
+                </p>
+
+                <h3 class="footer-social-title">FOYDALANISH SHARTLARI</h3>
+
+                <p class="footer-note">
+                    Shaxsiy ma’lumotlaringizni himoya qiling va chipta ma’lumotlarini tekshiring.
+                </p>
+
+            </div>
+
+            <!-- 4-UstUN: SHAXSIY MA'LUMOTLAR -->
+            <div class="footer-column footer-info">
+
+                <h3>MEN BILAN BOG‘LANISH</h3>
+
+                <div class="footer-contact-item">
+                    <span class="footer-icon">☎</span>
+                    <div>
+                        <p>Asosiy telefon</p>
+                        <h2>
+                            <a href="tel:+998200080907">
+                                +998 20 008 09 07
+                            </a>
+                        </h2>
+                    </div>
+                </div>
+
+                <div class="footer-contact-item">
+                    <span class="footer-icon">☎</span>
+                    <div>
+                        <p>Qo‘shimcha telefon</p>
+                        <h2>
+                            <a href="tel:+998500092007">
+                                +998 50 009 20 07
+                            </a>
+                        </h2>
+                    </div>
+                </div>
+
+                <h3>SAYT MA’LUMOTLARI</h3>
+
+                <p>Sayt: Bek temir yo‘l kassasi</p>
+                <p>Loyiha: Onlayn chipta qidirish</p>
+                <p>Til: O‘zbek tili</p>
+
+                <div class="footer-bottom-info">
+                    <p>Sayt o‘quv loyihasi sifatida ishlab chiqilgan.</p>
+                    <p>Reys va chipta ma’lumotlarini rasmiy manbalardan tekshiring.</p>
+                </div>
+
+                <div class="footer-badges">
+                    <span>🔒 Xavfsizlik</span>
+                    <span>🚆 Temir yo‘l</span>
+                </div>
+
+            </div>
+
+        </footer>
+
+    </main>
+
+    <!-- KIRISH VA RO'YXATDAN O'TISH -->
+    <section id="authPage" class="auth-page hidden">
+
+        <div class="auth-left">
+            <h1>Hisob oching, chiptani tezroq oling</h1>
+            <p>Ma'lumotlaringiz bir marta kiritiladi, keyingi safar chipta bir necha bosishda tayyor.</p>
+
+            <ul>
+                <li>● Tez rasmiylashtirish</li>
+                <li>● Buyurtmalar tarixi</li>
+                <li>● Qulay eslatmalar</li>
+            </ul>
+        </div>
+
+        <div class="auth-right">
+
+            <div class="auth-tabs">
+                <button id="loginTab">Kirish</button>
+                <button id="registerTab">Ro'yxatdan o'tish</button>
+            </div>
+
+            <!-- RO'YXATDAN O'TISH -->
+            <form id="registerForm">
+
+                <h2>Yangi hisob yaratish</h2>
+
+                <div class="form-row">
+                    <input type="text" placeholder="Ismingiz" required>
+                    <input type="text" placeholder="Familiyangiz" required>
+                </div>
+
+                <input type="tel" placeholder="+998" required>
+                <input type="text" placeholder="AA 1234567" required>
+
+                <div class="form-row">
+                    <input type="password" placeholder="Kamida 8 ta belgi" required>
+                    <input type="password" placeholder="Parolni qayta kiriting" required>
+                </div>
+
+                <label class="agree">
+                    <input type="checkbox" required>
+                    Foydalanish shartlari va maxfiylik siyosatiga roziman
+                </label>
+
+                <button class="yellow-btn full-btn" type="submit">
+                    Ro'yxatdan o'tish
+                </button>
+
+                <p class="auth-bottom">
+                    Hisobingiz bormi? <a href="#" id="goLogin">Kirish</a>
+                </p>
+
+            </form>
+
+            <!-- KIRISH -->
+            <form id="loginForm" class="hidden">
+                <h2>Hisobga kirish</h2>
+                <input type="tel" placeholder="Telefon raqami" required>
+                <input type="password" placeholder="Parolingiz" required>
+                <button class="yellow-btn full-btn" type="submit">Kirish</button>
+                <p class="auth-bottom">
+                    Hisobingiz yo'qmi? <a href="#" id="goRegister">Ro'yxatdan o'tish</a>
+                </p>
+            </form>
+
+        </div>
+    </section>
+
+    <!-- TELEFONNI TASDIQLASH -->
+    <section id="otpPage" class="simple-page hidden">
+
+        <div class="otp-box">
+            <h2>Telefonni tasdiqlang</h2>
+            <p>Telefon raqamingizga yuborilgan kodni kiriting.</p>
+
+            <div class="otp-inputs">
+                <input type="text" maxlength="1">
+                <input type="text" maxlength="1">
+                <input type="text" maxlength="1">
+                <input type="text" maxlength="1">
+            </div>
+
+            <button class="yellow-btn full-btn" id="verifyBtn">Tasdiqlash</button>
+            <p>Kodni qayta yuborish: <span>00:45</span></p>
+        </div>
+
+    </section>
+
+    <!-- REYSLAR NATIJASI -->
+    <section id="resultsPage" class="container hidden">
+
+        <h2>Reyslar natijalari</h2>
+
+        <div class="search-small">
+            <form id="resultSearchForm">
+                <input type="text" id="resultFrom" placeholder="Qayerdan">
+                <input type="text" id="resultTo" placeholder="Qayerga">
+                <input type="date" id="resultDate">
+                <input type="number" id="resultPassengers" value="1" min="1">
+                <button class="yellow-btn">Qidirish</button>
+            </form>
+        </div>
+
+        <h2 id="resultTitle">Toshkent → Samarqand</h2>
+
+        <div class="filter-buttons">
+            <button>Vaqt bo'yicha</button>
+            <button>Arzonroq</button>
+            <button>Tezroq</button>
+        </div>
+
+        <div id="resultList" class="result-list"></div>
+
+    </section>
+
+    <!-- CHIPTA RASMIYLASHTIRISH -->
+    <section id="bookingPage" class="container hidden">
+
+        <h2>Chipta rasmiylashtirish</h2>
+
+        <div class="booking-box">
+
+            <h3 id="bookingTrain">Afrosiyob 768</h3>
+            <p id="bookingRoute">Toshkent → Samarqand</p>
+            <p id="bookingTime">07:40 - 09:50</p>
+
+            <h3>Vagon sinfi</h3>
+
+            <div class="class-options">
+                <button data-class="Ekonom" class="active">Ekonom</button>
+                <button data-class="Premium">Premium</button>
+                <button data-class="VIP">VIP</button>
+            </div>
+
+            <h3>Yo'lovchi ma'lumotlari</h3>
+
+            <form id="bookingForm">
+
+                <div class="form-row">
+                    <input type="text" placeholder="Ism va familiya" required>
+                    <input type="tel" placeholder="Telefon raqami" required>
+                    <input type="text" placeholder="Pasport (seriya va raqam)" required>
+                </div>
+
+                <p>Telefon va pasport ma'lumotlari faqat buyurtma uchun ishlatiladi.</p>
+
+                <div class="total">
+                    Jami: <strong id="totalPrice">195 000 so'm</strong>
+                </div>
+
+                <button class="yellow-btn" type="submit">
+                    Chiptani rasmiylashtirish
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+    <!-- CHIPTA TAYYOR -->
+    <section id="ticketPage" class="container hidden">
+
+        <h2>Chiptangiz tayyor</h2>
+
+        <div class="ticket-box">
+            <div>
+                <h2 id="ticketRoute">Toshkent → Samarqand</h2>
+                <p id="ticketTrain">Afrosiyob 768</p>
+                <p id="ticketDate">2026-11-26</p>
+                <p id="ticketPassenger">Ism Familiya</p>
+                <p id="ticketPrice">293 000 so'm</p>
+            </div>
+
+            <div class="ticket-code">
+                <p>Bron kodi</p>
+                <h2 id="ticketCode">UTY-0K7M2</h2>
+            </div>
+        </div>
+
+        <p class="success-message">Bron muvaffaqiyatli saqlandi!</p>
+
+        <button class="yellow-btn" id="newSearchBtn">Yangi qidiruv</button>
+
+    </section>
+
+    <!-- BUYURTMANI TEKSHIRISH -->
+    <section id="checkPage" class="container hidden">
+
+        <div class="check-box">
+            <h2>Buyurtmani tekshirish</h2>
+
+            <form id="checkForm">
+                <input type="text" placeholder="Bron kodi" required>
+                <input type="tel" placeholder="Telefon raqami" required>
+                <button class="yellow-btn">Tekshirish</button>
+            </form>
+
+            <div id="checkResult"></div>
+        </div>
+
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
